@@ -222,15 +222,6 @@
                 Connexion sécurisée
             </div>
         </div>
-
-        <!-- Info Comptes -->
-        <div class="text-center mt-4 text-white">
-            <small>
-                <strong>Comptes de test :</strong><br>
-                Admin : admin@stock.com / password<br>
-                User : user@stock.com / password
-            </small>
-        </div>
     </div>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
